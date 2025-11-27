@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mainMenu"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#2FC8E8ED"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/t1Menu"
+        android:layout_width="194dp"
+        android:layout_height="84dp"
+        android:fontFamily="sans-serif-condensed-medium"
+        android:text="Bienvenidos al Mundo del Software"
+        android:textAlignment="center"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.137" />
+
+    <ImageView
+        android:id="@+id/img1Menu"
+        android:layout_width="213dp"
+        android:layout_height="215dp"
+        android:layout_marginStart="99dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginEnd="99dp"
+        android:layout_marginBottom="49dp"
+        android:contentDescription="img software"
+        app:layout_constraintBottom_toTopOf="@+id/b1Menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/t1Menu"
+        app:srcCompat="@drawable/software" />
+
+    <Button
+        android:id="@+id/b1Menu"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="99dp"
+        android:layout_marginEnd="99dp"
+        android:layout_marginBottom="11dp"
+        android:onClick="cambiar1"
+        android:text="Software de Sistema"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        android:textColor="#2196F3"
+        app:layout_constraintBottom_toTopOf="@+id/b2Menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img1Menu" />
+
+    <Button
+        android:id="@+id/b2Menu"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="99dp"
+        android:layout_marginEnd="80dp"
+        android:layout_marginBottom="113dp"
+        android:onClick="cambiar1"
+        android:text="Software de Aplicación"
+        android:textAppearance="@style/TextAppearance.AppCompat.Medium"
+        android:textColor="#2196F3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/b1Menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
